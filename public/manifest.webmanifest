@@ -1,6 +1,6 @@
 {
-  "name": "agro-tourism-website",
-  "short_name": "agro-tourism-website",
+  "name": "Agro Vibe",
+  "short_name": "Tourism Website",
   "display": "standalone",
   "scope": "./",
   "start_url": "./",

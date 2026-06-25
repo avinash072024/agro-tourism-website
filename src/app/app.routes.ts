@@ -6,6 +6,8 @@ import { NotFoundComponent } from './pages/not-found/not-found.component';
 import { ToursComponent } from './pages/tours/tours.component';
 import { MarketComponent } from './pages/market/market.component';
 import { ContactComponent } from './pages/contact/contact.component';
+import { PrivacyPolicyComponent } from './pages/privacy-policy/privacy-policy.component';
+import { TermsOfServiceComponent } from './pages/terms-of-service/terms-of-service.component';
 
 export const routes: Routes = [
     {
@@ -37,6 +39,16 @@ export const routes: Routes = [
         path: 'market',
         component: MarketComponent,
         title: `${Constants.APP_NAME} - Market`
+    },
+    {
+        path: 'privacy-policy',
+        component: PrivacyPolicyComponent,
+        title: `${Constants.APP_NAME} - Privacy Policy`
+    },
+    {
+        path: 'terms-of-service',
+        component: TermsOfServiceComponent,
+        title: `${Constants.APP_NAME} - Terms of Service`
     },
     {
         path: '**',

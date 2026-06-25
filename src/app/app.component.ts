@@ -5,10 +5,11 @@ import { NavbarComponent } from './components/navbar/navbar.component';
 import { FooterComponent } from './components/footer/footer.component';
 import * as AOS from 'aos';
 import { HeaderComponent } from './components/header/header.component';
+import { ScrollTopComponent } from "./components/scroll-top/scroll-top.component";
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, HeaderComponent, FooterComponent],
+  imports: [RouterOutlet, HeaderComponent, FooterComponent, ScrollTopComponent],
   templateUrl: './app.component.html',
   styleUrl: './app.component.scss'
 })
@@ -25,4 +26,6 @@ export class AppComponent implements OnInit {
       });
     }
   }
+
+  
 }

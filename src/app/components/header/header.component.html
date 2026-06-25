@@ -1,6 +1,6 @@
 <nav class="navbar navbar-expand-lg fixed-top transition-all" [class.scrolled]="isScrolled()">
   <div class="container">
-    <a class="navbar-brand logo-brand" routerLink="/">
+    <!-- <a class="navbar-brand logo-brand" routerLink="/">
       <span class="logo-badge">
         <span class="logo-initials">{{ (myInformation?.firstName || 'A')[0] | uppercase }}{{ (myInformation?.lastName ||
           'V')[0] | uppercase }}</span>
@@ -8,14 +8,14 @@
       <span class="logo-text">
         <span class="logo-first">Agro</span><span class="logo-last">Vibe.</span>
       </span>
-    </a>
+    </a> -->
 
-    <!-- <a class="navbar-brand fw-extrabold text-primary fs-3 d-flex align-items-center" routerLink="/">
+    <a class="navbar-brand fw-extrabold text-primary fs-3 d-flex align-items-center" routerLink="/">
       <div class="brand-icon-box me-2 bg-primary text-white rounded-3 d-flex align-items-center justify-content-center">
         <i class="bi bi-patch-check-fill fs-4"></i>
       </div>
-      <span class="tracking-tight fw-bold text-body">Agro<span class="text-primary">Vibe</span></span>
-    </a> -->
+      <span class="tracking-tight fw-bold text-body">{{appName1}}<span class="text-primary">{{appName2}}</span></span>
+    </a>
 
     <div class="d-flex align-items-center gap-3 order-lg-last">
       <div class="dropdown">
@@ -60,10 +60,6 @@
 
       <button class="navbar-toggler shadow-none border-0 p-0" type="button" data-bs-toggle="offcanvas"
         data-bs-target="#mobileMenu">
-        <!-- <div class="toggler-icon">
-      <span></span>
-      <span></span>
-    </div> -->
         <i class="bi bi-grid-fill fs-2 text-primary"></i>
       </button>
     </div>
@@ -85,7 +81,7 @@
 
 <div class="offcanvas offcanvas-end border-0" tabindex="-1" id="mobileMenu" data-bs-backdrop="static">
   <div class="offcanvas-header py-4 px-4 d-flex justify-content-between align-items-center">
-    <a class="navbar-brand logo-brand" routerLink="/">
+    <!-- <a class="navbar-brand logo-brand" routerLink="/">
       <span class="logo-badge">
         <span class="logo-initials">{{ (myInformation?.firstName || 'A')[0] | uppercase }}{{ (myInformation?.lastName ||
           'V')[0] | uppercase }}</span>
@@ -94,6 +90,12 @@
         <span class="logo-first">{{ myInformation?.firstName || 'Agro' | titlecase }}</span><span
           class="logo-last">{{ myInformation?.lastName || 'Vibe' | titlecase }}.</span>
       </span>
+    </a> -->
+    <a class="navbar-brand fw-extrabold text-primary fs-3 d-flex align-items-center" routerLink="/">
+      <div class="brand-icon-box me-2 bg-primary text-white rounded-3 d-flex align-items-center justify-content-center">
+        <i class="bi bi-patch-check-fill fs-4"></i>
+      </div>
+      <span class="tracking-tight fw-bold text-body">{{appName1}}<span class="text-primary">{{appName2}}</span></span>
     </a>
     <button type="button" class="btn-close-custom" data-bs-dismiss="offcanvas">
       <i class="bi bi-x-lg"></i>
@@ -112,8 +114,7 @@
 
     <div class="mt-auto pt-3 px-4 border-top">
       <p class="mb-0 text-center small text-muted"><i class="bi bi-c-circle"></i> {{currentYear}} <span
-          class="fw-bold mb-0">{{myInformation?.firstName || 'Agro' | titlecase}} {{myInformation?.lastName || 'Vibe' |
-          titlecase}}</span>.</p>
+          class="fw-bold mb-0">{{appName1}} {{appName2}}</span>.</p>
     </div>
   </div>
 </div>

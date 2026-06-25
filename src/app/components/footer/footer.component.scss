@@ -1,0 +1,64 @@
+// .tracking-tight {
+//     letter-spacing: -0.5px;
+// }
+
+// .mb-35 {
+//     margin-bottom: 0.85rem;
+// }
+
+// .gap-25 {
+//     gap: 0.6rem;
+// }
+
+// /* Social Tokens Interaction */
+// .social-token {
+//     width: 36px;
+//     height: 36px;
+//     transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+// }
+
+// .social-token:hover {
+//     background-color: var(--bs-primary) !important;
+//     color: #fff !important;
+//     border-color: var(--bs-primary) !important;
+//     transform: translateY(-3px);
+//     box-shadow: 0 4px 12px rgba(var(--bs-primary-rgb), 0.25);
+// }
+
+// /* Slick Link Slide Animation */
+// .footer-link {
+//     transition: all 0.2s ease;
+//     position: relative;
+// }
+
+// .footer-link:hover {
+//     color: var(--bs-primary) !important;
+//     transform: translateX(4px);
+// }
+
+// /* Live Telemetry Node Pulse */
+// .status-pulse {
+//     width: 7px;
+//     height: 7px;
+//     background-color: #20c997;
+//     border-radius: 50%;
+//     display: inline-block;
+//     animation: microPulse 2s infinite;
+// }
+
+// @keyframes microPulse {
+//     0% {
+//         transform: scale(0.9);
+//         opacity: 0.6;
+//     }
+
+//     50% {
+//         transform: scale(1.1);
+//         opacity: 1;
+//     }
+
+//     100% {
+//         transform: scale(0.9);
+//         opacity: 0.6;
+//     }
+// }

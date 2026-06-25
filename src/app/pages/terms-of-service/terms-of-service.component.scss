@@ -1,0 +1,14 @@
+.bg-transparent-hover:hover {
+    background-color: var(--bs-secondary-bg) !important;
+    color: var(--bs-primary) !important;
+    transform: translateX(4px);
+    transition: all 0.25s ease-in-out;
+}
+
+.list-group-item {
+    transition: all 0.25s ease;
+}
+
+.legal-block {
+    scroll-margin-top: 120px;
+}

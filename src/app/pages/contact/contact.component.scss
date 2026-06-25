@@ -1,0 +1,180 @@
+// Custom layout variables and properties mapping
+.agro-contact-wrapper {
+    --transition-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+    --card-blur: 20px;
+
+    // Text Gradient System that samples your dynamic skin colors
+    .text-gradient {
+        background: linear-gradient(135deg, var(--bs-primary) 0%, rgba(var(--bs-primary-rgb), 0.65) 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+}
+
+.fw-black {
+    font-weight: 900;
+}
+
+.tracking-wider {
+    letter-spacing: 0.08em;
+}
+
+.tracking-tight {
+    letter-spacing: -0.03em;
+}
+
+.small-caps {
+    font-size: 0.72rem;
+    letter-spacing: 0.12em;
+}
+
+.micro-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.45rem;
+}
+
+.meta-label {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--bs-secondary-color);
+    opacity: 0.8;
+}
+
+// Custom Icons Avatar Glow effects based on skin primary selection
+.icon-avatar {
+    width: 48px;
+    height: 48px;
+    transition: transform 0.3s var(--transition-smooth);
+
+    &.shadow-primary-sm {
+        box-shadow: 0 8px 20px -4px rgba(var(--bs-primary-rgb), 0.4);
+    }
+}
+
+// Overhauled Info Cards
+.agro-info-card {
+    background: rgba(var(--bs-body-bg-rgb), 0.6) !important;
+    backdrop-filter: blur(var(--card-blur));
+    -webkit-backdrop-filter: blur(var(--card-blur));
+    border: 1px solid rgba(var(--bs-border-color-rgb), 0.08) !important;
+    border-radius: 16px;
+    transition: all 0.3s var(--transition-smooth);
+
+    &:hover {
+        transform: translateY(-3px);
+        border-color: rgba(var(--bs-primary-rgb), 0.25) !important;
+        box-shadow: 0 12px 24px -8px rgba(0, 0, 0, 0.08) !important;
+
+        .icon-avatar {
+            transform: scale(1.08) rotate(-5deg);
+        }
+    }
+}
+
+// Premium Modern Cyber-Glass Panel Form Component styling
+.agro-glass-form {
+    background: rgba(var(--bs-body-bg-rgb), 0.55) !important;
+    backdrop-filter: blur(var(--card-blur));
+    -webkit-backdrop-filter: blur(var(--card-blur));
+    border: 1px solid rgba(var(--bs-border-color-rgb), 0.12) !important;
+    border-radius: 24px;
+    box-shadow: 0 32px 64px -16px rgba(0, 0, 0, 0.06),
+        0 0 0 1px rgba(var(--bs-body-color-rgb), 0.02) !important;
+
+    // Interactive individual styling overrides for dynamic light / dark mode themes
+    // .form-control {
+    //     background: rgba(var(--bs-tertiary-bg-rgb), 0.4);
+    //     border: 1px solid rgba(var(--bs-border-color-rgb), 0.5);
+    //     color: var(--bs-body-color);
+    //     padding: 0.75rem 1rem;
+    //     border-radius: 12px;
+    //     font-size: 0.95rem;
+    //     transition: all 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+    //     &:focus {
+    //         background: var(--bs-body-bg);
+    //         border-color: var(--bs-primary);
+    //         box-shadow: 0 0 0 4px rgba(var(--bs-primary-rgb), 0.12);
+    //     }
+
+    //     &::placeholder {
+    //         color: var(--bs-secondary-color);
+    //         opacity: 0.45;
+    //     }
+    // }
+}
+
+// Micro-interaction styling for the Primary Form Button
+.btn-interactive-submit {
+    background: var(--bs-primary);
+    border: none;
+    color: #ffffff;
+    transition: all 0.3s var(--transition-smooth);
+    box-shadow: 0 12px 28px -6px rgba(var(--bs-primary-rgb), 0.35);
+    position: relative;
+    overflow: hidden;
+
+    &:hover:not(:disabled) {
+        background: rgba(var(--bs-primary-rgb), 0.9);
+        transform: translateY(-2px);
+        box-shadow: 0 16px 32px -4px rgba(var(--bs-primary-rgb), 0.45);
+
+        i {
+            transform: translateX(4px);
+        }
+    }
+
+    &:active:not(:disabled) {
+        transform: translateY(1px);
+    }
+
+    &:disabled {
+        background: var(--bs-secondary-bg);
+        color: var(--bs-secondary-color);
+        opacity: 0.6;
+        box-shadow: none;
+        cursor: not-allowed;
+    }
+}
+
+// Elastic Custom Spinner Component 
+.spinner-elastic {
+    width: 18px;
+    height: 18px;
+    border: 2px solid transparent;
+    border-top-color: currentColor;
+    border-left-color: currentColor;
+    border-radius: 50%;
+    animation: spinSpeed 0.65s linear infinite;
+}
+
+@keyframes spinSpeed {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.animate-fade-in {
+    animation: fadeInDown 0.25s var(--transition-smooth) forwards;
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-4px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+// Light vs Dark optimization checks to make validation text stand out perfectly
+.is-invalid~.invalid-feedback {
+    font-weight: 500;
+    font-size: 0.78rem;
+}

@@ -1,0 +1,64 @@
+<nav class="navbar navbar-expand-lg fixed-top navbar-custom glass-panel" [ngClass]="{'scrolled': isScrolled}">
+    <div class="container">
+        <a class="navbar-brand fw-extrabold text-primary fs-3 d-flex align-items-center" routerLink="/">
+            <div class="brand-icon-box me-2 bg-primary text-white rounded-3 d-flex align-items-center justify-content-center"
+                style="width: 40px; height: 40px;">
+                <i class="bi bi-patch-check-fill fs-4"></i>
+            </div>
+            <span class="tracking-tight fw-bold text-body">Agro<span class="text-primary">Vibe</span></span>
+        </a>
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+            data-bs-target="#agroNavbar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="agroNavbar">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center gap-2">
+                <li class="nav-item"><a class="nav-link px-3 fw-medium" routerLink="/home"
+                        routerLinkActive="text-primary fw-bold" [routerLinkActiveOptions]="{exact:true}">Home</a></li>
+                <li class="nav-item"><a class="nav-link px-3 fw-medium" routerLink="/tours"
+                        routerLinkActive="text-primary fw-bold">Experiences</a></li>
+                <li class="nav-item"><a class="nav-link px-3 fw-medium" routerLink="/market"
+                        routerLinkActive="text-primary fw-bold">Marketplace</a></li>
+                <li class="nav-item"><a class="nav-link px-3 fw-medium" routerLink="/about"
+                        routerLinkActive="text-primary fw-bold">About Eco</a></li>
+                <li class="nav-item"><a class="nav-link px-3 fw-medium me-3" routerLink="/contact"
+                        routerLinkActive="text-primary fw-bold">Contact</a></li>
+
+                <li class="nav-item d-flex gap-2">
+                    <button class="btn btn-icon rounded-circle border-0 text-body bg-light-subtle shadow-sm"
+                        (click)="toggleTheme()" style="width: 42px; height: 42px;">
+                        <i class="bi"
+                            [ngClass]="currentTheme === 'dark' ? 'bi-sun-fill text-warning' : 'bi-moon-stars-fill'"></i>
+                    </button>
+
+                    <div class="dropdown">
+                        <button class="btn btn-icon rounded-circle border-0 bg-primary text-white shadow-sm"
+                            data-bs-toggle="dropdown" style="width: 42px; height: 42px;">
+                            <i class="bi bi-palette-fill"></i>
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end border-2 border-primary shadow-lg rounded-4 p-2 mt-3">
+                            <li>
+                                <h6 class="dropdown-header fw-bold">Select Visual Skin</h6>
+                            </li>
+                            <li><button class="dropdown-item rounded-3 py-2" (click)="changeSkin('default-blue')">🔵
+                                    Default Blue</button></li>
+                            <li><button class="dropdown-item rounded-3 py-2" (click)="changeSkin('emerald-green')">🟢
+                                    Emerald Green</button></li>
+                            <li><button class="dropdown-item rounded-3 py-2" (click)="changeSkin('vibrant-purple')">🟣
+                                    Vibrant Purple</button></li>
+                            <li><button class="dropdown-item rounded-3 py-2" (click)="changeSkin('hot-pink')">🌸 Hot
+                                    Pink</button></li>
+                            <li><button class="dropdown-item rounded-3 py-2" (click)="changeSkin('sunset-orange')">🟠
+                                    Sunset Orange</button></li>
+                            <li><button class="dropdown-item rounded-3 py-2" (click)="changeSkin('cyan-wave')">🌊 Cyan
+                                    Wave</button></li>
+                            <li><button class="dropdown-item rounded-3 py-2" (click)="changeSkin('crimson-red')">🔴
+                                    Crimson Red</button></li>
+                        </ul>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>

@@ -1,0 +1,89 @@
+<div class="about-section py-5 my-3 position-relative overflow-hidden">
+    <!-- Section 1: Hero split row -->
+    <div class="container mb-5">
+        <div class="row mb-3">
+            <div class="col-12 text-center" data-aos="fade-down">
+                <span
+                    class="badge bg-primary-subtle text-primary border border-primary-subtle px-3 py-2 rounded-pill mb-3 fw-semibold text-uppercase tracking-wider">🌿
+                    Our Mandate</span>
+            </div>
+        </div>
+        <div class="row align-items-center g-5">
+            <!-- Left Asymmetric Photo Grid -->
+            <div class="col-lg-6" data-aos="fade-right">
+                <div class="row g-3">
+                    <div class="col-8">
+                        <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?q=80&w=600"
+                            class="img-fluid rounded-4 shadow-sm object-fit-cover w-100" style="height: 320px;"
+                            alt="Sustainable farmland landscape">
+                    </div>
+                    <div class="col-4">
+                        <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?q=80&w=300"
+                            class="img-fluid rounded-4 shadow-sm object-fit-cover w-100 mb-3" style="height: 150px;"
+                            alt="Fresh harvested crops">
+                        <img src="https://images.unsplash.com/photo-1595855759920-86582396756a?q=80&w=300"
+                            class="img-fluid rounded-4 shadow-sm object-fit-cover w-100" style="height: 154px;"
+                            alt="Farmer working soil">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Content Column -->
+            <div class="col-lg-6 text-start" data-aos="fade-left">
+                <!-- <span
+                    class="badge bg-success-subtle text-success border border-success-subtle px-3 py-2 rounded-pill mb-3 fw-semibold text-uppercase tracking-wider">🌿
+                    Our Mandate</span> -->
+                <h2 class="display-5 fw-bold text-body mb-4 lh-sm">Bridging Conscious Communities & Sovereign Soil</h2>
+                <p class="text-muted mb-4 lead" style="font-size: 1.1rem;">
+                    We believe agricultural supply chains shouldn't be a black box. Founded to dismantle industrial
+                    supermarket opacity, our platform links conscious urban buyers directly to precision-managed
+                    regenerative farmlands.
+                </p>
+                <p class="text-muted mb-4" style="font-size: 0.95rem; line-height: 1.6;">
+                    By bypassing traditional logistical hubs and mid-tier wholesalers, we ensure that over 82% of every
+                    transaction dollar flows straight back into rural infrastructure development, living-wage farming
+                    compensation, and organic soil enrichment programs.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Section 2: Transparent Metric Dashboard row -->
+    <div class="bg-body-tertiary border-y border-light-subtle py-5 my-3">
+        <div class="container">
+            <div class="row g-4 text-center justify-content-center">
+                <div class="col-6 col-md-3" *ngFor="let stat of metrics">
+                    <div class="p-2">
+                        <div class="display-5 fw-extrabold text-primary mb-1">{{stat.value}}</div>
+                        <div class="text-uppercase text-muted  fw-bold tracking-wide"
+                            style="font-size: 0.75rem;">{{stat.label}}</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Section 3: Pillars Breakdown Grid -->
+    <div class="container pt-4">
+        <div class="text-center mb-5" data-aos="fade-down">
+            <h3 class="fw-bold text-body">Our Operational Pillars</h3>
+            <p class="text-muted max-w-xl mx-auto">The transparent non-negotiable principles guiding our agronomic
+                architecture.</p>
+        </div>
+
+        <div class="row g-4 text-start">
+            <div class="col-md-4" *ngFor="let pillar of pillars; let idx = index" [attr.data-aos]="'fade-up'"
+                [attr.data-aos-delay]="idx * 100">
+                <div class="card h-100 p-4 bg-body rounded-4 shadow border border-light-subtle">
+                    <div class="icon-shape rounded-3 bg-primary-subtle text-primary d-flex align-items-center justify-content-center mb-4"
+                        style="width: 48px; height: 48px; font-size: 1.2rem;">
+                        <i class="bi {{pillar.icon}} fs-4"></i>
+                    </div>
+                    <h5 class="fw-bold text-body mb-3">{{pillar.title}}</h5>
+                    <p class="text-muted small mb-0" style="line-height: 1.6; font-size: 0.88rem;">
+                        {{pillar.description}}</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

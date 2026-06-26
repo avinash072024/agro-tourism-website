@@ -1,38 +1,3 @@
-<!-- <div class="toast-overlay-container position-fixed bottom-0 end-0 p-3 p-md-4" style="z-index: 2000;">
-    @for (toast of toastService.toasts(); track toast.id) {
-    <div class="modern-toast d-flex align-items-start p-3 mb-3 rounded-4 shadow-lg"
-        [className]="'modern-toast ' + toast.type" role="alert" aria-live="assertive" aria-atomic="true">
-
-        <div class="toast-status-icon me-3 d-flex align-items-center justify-content-center rounded-3">
-            @if (toast.type === 'success') { <i class="bi bi-check-all fs-4"></i> }
-            @if (toast.type === 'error') { <i class="bi bi-exclamation-octagon-fill fs-5"></i> }
-            @if (toast.type === 'info') { <i class="bi bi-lightning-charge-fill fs-5"></i> }
-        </div>
-
-        <div class="flex-grow-1 me-2 text-start">
-            <h6 class="fw-bold mb-1 toast-heading">{{ toast.title }}</h6>
-            <p class="small mb-0 opacity-85 toast-description">{{ toast.message }}</p>
-        </div>
-
-        <button type="button" class="btn-close btn-close-custom ms-auto shadow-none" aria-label="Close"
-            (click)="toastService.remove(toast.id)"></button>
-
-        <div class="toast-countdown-bar" [style.animation-duration.ms]="toast.duration || 4000"></div>
-    </div>
-    }
-</div> -->
-
-
-
-
-
-
-
-
-
-
-
-
 <div class="toast-overlay-wrapper position-fixed bottom-0 end-0 p-3 p-sm-4" style="z-index: 2050;">
     @for (toast of toastService.toasts(); track toast.id) {
     <div class="hyper-toast d-flex flex-column mb-3 rounded-4"

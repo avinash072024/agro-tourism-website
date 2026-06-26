@@ -15,6 +15,7 @@ export class HeaderComponent {
   themeService = inject(ThemeService);
   isScrolled = signal(false);
   private platformId = inject(PLATFORM_ID);
+  appName: string = Constants.APP_NAME;
   appName1: string = Constants.APP_NAME1;
   appName2: string = Constants.APP_NAME2;
   currentYear: number = new Date().getFullYear();

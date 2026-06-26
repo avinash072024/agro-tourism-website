@@ -91,7 +91,7 @@
           class="logo-last">{{ myInformation?.lastName || 'Vibe' | titlecase }}.</span>
       </span>
     </a> -->
-    <a class="navbar-brand fw-extrabold text-primary fs-3 d-flex align-items-center" routerLink="/">
+    <a class="navbar-brand fw-extrabold text-primary fs-3 d-flex align-items-center" routerLink="/" data-bs-dismiss="offcanvas">
       <div class="brand-icon-box me-2 bg-primary text-white rounded-3 d-flex align-items-center justify-content-center">
         <i class="bi bi-patch-check-fill fs-4"></i>
       </div>
@@ -114,7 +114,7 @@
 
     <div class="mt-auto pt-3 px-4 border-top">
       <p class="mb-0 text-center small text-muted"><i class="bi bi-c-circle"></i> {{currentYear}} <span
-          class="fw-bold mb-0">{{appName1}} {{appName2}}</span>.</p>
+          class="fw-bold mb-0">{{appName}}</span>.</p>
     </div>
   </div>
 </div>
